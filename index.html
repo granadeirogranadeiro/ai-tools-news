@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Tools News</title>
+
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #121a2b;
+      --border: rgba(255,255,255,0.12);
+      --text: #e9eefc;
+      --muted: rgba(233,238,252,0.65);
+      --accent: #7aa2ff;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 28px 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    .meta {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 28px 24px;
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+      margin-bottom: 18px;
+    }
+
+    /* ---------- CARDS ---------- */
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+
+    .card h3 {
+      margin: 6px 0 8px;
+      font-size: 17px;
+    }
+
+    .card p {
+      margin: 0 0 10px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .card a {
+      color: var(--accent);
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(122,162,255,0.15);
+      color: var(--accent);
+    }
+
+    /* ---------- TABLE ---------- */
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    th {
+      font-weight: 600;
+      color: var(--muted);
+      background: rgba(255,255,255,0.03);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* ---------- LINKS ---------- */
+
+    ul.links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    ul.links li {
+      margin-bottom: 8px;
+    }
+
+    ul.links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🧠 AI Tools News</h1>
+  <div class="meta">
+    Atualizado: {{DATE}} · Europe/Lisbon · Fontes: notas oficiais + imprensa · Modo: resumo diário
+  </div>
+</header>
+
+<main>
+
+  <!-- HIGHLIGHTS -->
+  <section>
+    <h2>✨ Highlights</h2>
+    <div class="grid">
+      
+    <a class="card" href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener">
+        <span class="tag">🚀 Google AI</span>
+        <h3>60 of our biggest announcements in 2026</h3>
+        <p><strong>NOTÍCIA IMPORTANTE</strong> — fonte: Google AI</p>
+        <span class="cta">👉 Abrir artigo</span>
+    </a>
+    
+
+    <a class="card" href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/" target="_blank" rel="noopener">
+        <span class="tag">🚀 Google AI</span>
+        <h3>The latest AI news we announced in December 2026</h3>
+        <p><strong>NOTÍCIA IMPORTANTE</strong> — fonte: Google AI</p>
+        <span class="cta">👉 Abrir artigo</span>
+    </a>
+    
+
+    <a class="card" href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/" target="_blank" rel="noopener">
+        <span class="tag">🚀 Google AI</span>
+        <h3>6 ways to stick to your 2027 resolutions with Search</h3>
+        <p><strong>NOTÍCIA IMPORTANTE</strong> — fonte: Google AI</p>
+        <span class="cta">👉 Abrir artigo</span>
+    </a>
+    
+
+    <a class="card" href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/" target="_blank" rel="noopener">
+        <span class="tag">🚀 Google AI</span>
+        <h3>70 of our most helpful tips and prompts of 2026</h3>
+        <p><strong>NOTÍCIA IMPORTANTE</strong> — fonte: Google AI</p>
+        <span class="cta">👉 Abrir artigo</span>
+    </a>
+    
+    </div>
+  </section>
+
+  <!-- WHAT IT MEANS -->
+  <section>
+    <h2>🧭 What it means</h2>
+    
+    <div class="card" style="background:rgba(122,162,255,0.15)">
+        <h3>🧠 Impacto prático (DEBUG)</h3>
+        <p>
+        Esta página foi <strong>gerada automaticamente às 14:57:31</strong>.
+        Se estás a ver este texto, o <code>build.py</code> está ativo e o pipeline funciona.
+        </p>
+    </div>
+    
+  </section>
+
+  <!-- RELEASE NOTES -->
+  <section>
+    <h2>🧾 Release Notes</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Data</th>
+          <th>Ferramenta</th>
+          <th>O que mudou</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+    <tr>
+        <td>12 jan 2026</td>
+        <td>🧩 ChatGPT</td>
+        <td>✍️ Melhorias claras de edição e precisão.</td>
+        <td><a href="https://openai.com/news" target="_blank">Fonte</a></td>
+    </tr>
+    
+
+    <tr>
+        <td>15 jan 2026</td>
+        <td>🧩 ChatGPT macOS</td>
+        <td>🛑 Funcionalidade Voice será removida.</td>
+        <td><a href="https://openai.com" target="_blank">Fonte</a></td>
+    </tr>
+    
+
+    <tr>
+        <td>11 jan 2026</td>
+        <td>🧩 Claude</td>
+        <td>🧬 Expansão para Healthcare & Life Sciences.</td>
+        <td><a href="https://www.anthropic.com/news" target="_blank">Fonte</a></td>
+    </tr>
+    
+
+    <tr>
+        <td>5 jan 2026</td>
+        <td>🧩 Claude API</td>
+        <td>⚠️ Opus 3 removido → migrar para Opus 4.5.</td>
+        <td><a href="https://docs.anthropic.com" target="_blank">Fonte</a></td>
+    </tr>
+    
+
+    <tr>
+        <td>jan 2026</td>
+        <td>🧩 Slack</td>
+        <td>💬 Melhorias visuais em Huddles.</td>
+        <td><a href="https://slack.com/updates" target="_blank">Fonte</a></td>
+    </tr>
+    
+      </tbody>
+    </table>
+  </section>
+
+  <!-- VIDEOS -->
+  <section>
+    <h2>🎥 Vídeos recomendados</h2>
+    <div class="grid">
+      
+    <a class="card" href="https://www.youtube.com/results?search_query=Fireship+AI+Agents+explained+in+7+minutes+%F0%9F%94%B4+TESTE" target="_blank" rel="noopener">
+        <h3>🎥 Fireship</h3>
+        <p>AI Agents explained in 7 minutes 🔴 TESTE</p>
+        <span class="cta">▶ Ver no YouTube</span>
+    </a>
+    
+
+    <a class="card" href="https://www.youtube.com/results?search_query=Google+Developers+Google+AI+roadmap+explained" target="_blank" rel="noopener">
+        <h3>🎥 Google Developers</h3>
+        <p>Google AI roadmap explained</p>
+        <span class="cta">▶ Ver no YouTube</span>
+    </a>
+    
+
+    <a class="card" href="https://www.youtube.com/results?search_query=Anthropic+Claude+models+%26+agents+overview" target="_blank" rel="noopener">
+        <h3>🎥 Anthropic</h3>
+        <p>Claude models & agents overview</p>
+        <span class="cta">▶ Ver no YouTube</span>
+    </a>
+    
+
+    <a class="card" href="https://www.youtube.com/results?search_query=Notion+Automating+workflows+with+AI+agents" target="_blank" rel="noopener">
+        <h3>🎥 Notion</h3>
+        <p>Automating workflows with AI agents</p>
+        <span class="cta">▶ Ver no YouTube</span>
+    </a>
+    
+
+    <a class="card" href="https://www.youtube.com/results?search_query=TechCrunch+Breaking+changes+in+AI+APIs" target="_blank" rel="noopener">
+        <h3>🎥 TechCrunch</h3>
+        <p>Breaking changes in AI APIs</p>
+        <span class="cta">▶ Ver no YouTube</span>
+    </a>
+    
+    </div>
+  </section>
+
+  <!-- LINKS -->
+  <section>
+    <h2>🔗 Links</h2>
+    <ul class="links">
+      <li><a href='https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/' target='_blank'>60 of our biggest announcements in 2026</a></li>
+<li><a href='https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/' target='_blank'>The latest AI news we announced in December 2026</a></li>
+<li><a href='https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/' target='_blank'>6 ways to stick to your 2027 resolutions with Search</a></li>
+<li><a href='https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/' target='_blank'>70 of our most helpful tips and prompts of 2026</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  Página atualizada automaticamente todos os dias · GitHub Actions
+</footer>
+
+</body>
+</html>
